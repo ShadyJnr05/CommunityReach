@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Secrets and local files
+.env
+!.env.example
+backend/communityreach.db*
+backend/.staff-login
+
+# Uploaded images
+backend/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db

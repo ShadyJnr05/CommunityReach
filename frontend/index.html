@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Find local programs, get support, and volunteer with CommunityReach." />
+    <title>CommunityReach</title>
+    <script>
+      // Vite replaces this placeholder during development and production builds.
+      // Live Server serves this file directly, so open the local FastAPI site.
+      if ('%MODE%'.startsWith('%') && ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+        location.replace('http://127.0.0.1:8000/')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main>
+        <h1>CommunityReach</h1>
+        <p>Using VS Code Live Server? Start the CommunityReach backend, then <a href="http://127.0.0.1:8000/">open CommunityReach</a>.</p>
+        <noscript><p>Enable JavaScript to use CommunityReach.</p></noscript>
+      </main>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
